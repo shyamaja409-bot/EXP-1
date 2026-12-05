@@ -2,7 +2,7 @@
 
 | **Name:** | J Shyam Sundar | **Reg. No.:** | 26004326 |
 |---|---|---|---|
-| **Date:** | 05-12-2026 | **Batch / Section:** | |
+| **Date:** | 05-12-2026 | **Batch / Section:** | 19EE305-26ODJ102 |
 
 ---
 
@@ -124,3 +124,4 @@ Substitute the observed values and verify that the total current entering the no
 **Figure 6:** KCL calculation
 
 ## RESULT
+Thus, the kirchhoff's voltage law and kirchhoff's current law has been verified successfully.
